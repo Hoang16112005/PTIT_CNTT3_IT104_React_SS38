@@ -1,0 +1,46 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "Sóng",
+      "author": "Xuân Quỳnh",
+      "year": 2001,
+      "category": "Thơ"
+    },
+    {
+      "id": "1759113083838",
+      "title": "Vợ Chồng A Phủ",
+      "author": "Tô Hoài",
+      "year": 2015,
+      "category": "Văn học"
+    },
+    {
+      "id": "1759151757476",
+      "title": "Đất nước",
+      "author": "Nguyễn Khoa Điềm",
+      "year": 2000,
+      "category": "Thơ"
+    },
+    {
+      "id": "1759151794361",
+      "title": "Vợ Nhặt",
+      "author": "Kim Lân",
+      "year": 1945,
+      "category": "Văn học"
+    },
+    {
+      "id": "1759151859170",
+      "title": "Tây Tiến",
+      "author": "Quang Dũng",
+      "year": 1950,
+      "category": "Thơ"
+    },
+    {
+      "id": "1759151889677",
+      "title": "Chiếc thuyền ngoài xa",
+      "author": "Nguyễn Minh Châu",
+      "year": 1975,
+      "category": "Văn học"
+    }
+  ]
+}
